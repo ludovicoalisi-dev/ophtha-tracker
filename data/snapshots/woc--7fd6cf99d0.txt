@@ -94,31 +94,3 @@ Accept
 Reject
 Settings
 Change cookie settings
-Close GDPR Cookie Settings
-Privacy Overview
-Strictly Necessary Cookies
-Analytics
-Marketing
-Powered by
-GDPR Cookie Compliance
-(opens in a new tab)
-Privacy Overview
-This website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful. Full details are available in our
-Privacy Policy
-.
-Strictly Necessary Cookies
-Strictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings.
-Enabled
-Disabled
-Analytics
-This website uses Google Analytics to collect anonymous information such as the number of visitors to the site, and the most popular pages.
-Keeping this cookie enabled helps us to improve our website.
-Enabled
-Disabled
-Marketing
-This website uses Google Tag Manager for Marketing purposes. You can find out more about this here:
-https://business.safety.google/adscookies/
-Enabled
-Disabled
-Enable All
-Save Settings

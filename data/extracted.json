@@ -1,7 +1,7 @@
 {
   "aiccer": {
     "series_id": "aiccer",
-    "checked": "2026-11-15",
+    "checked": "2026-12-02",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-03-18",
@@ -16,7 +16,7 @@
   },
   "apao": {
     "series_id": "apao",
-    "checked": "2026-11-01",
+    "checked": "2026-12-02",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-03-18",
@@ -24,7 +24,7 @@
     "city": "Singapore",
     "country": "Singapore",
     "venue": "Suntec Singapore Convention & Exhibition Centre",
-    "website": "https://2027.apaophth.org/",
+    "website": null,
     "source": "https://2027.apaophth.org/",
     "deadlines": [
       {
@@ -53,7 +53,7 @@
   },
   "ascrs": {
     "series_id": "ascrs",
-    "checked": "2026-11-15",
+    "checked": "2026-12-02",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-04-02",
@@ -63,12 +63,20 @@
     "venue": null,
     "website": null,
     "source": "https://www.ascrs.org/meetings/Next-Year",
-    "deadlines": [],
+    "deadlines": [
+      {
+        "type": "early_bird",
+        "date": "2027-01-22",
+        "quote": "2027 ASCRS Annual Meeting registration is open! Early-bird rates end Friday, January 22.",
+        "label": "Early-bird rates end Friday, January 22.",
+        "source": "https://www.ascrs.org/meetings/Next-Year"
+      }
+    ],
     "discarded": []
   },
   "asrs": {
     "series_id": "asrs",
-    "checked": "2026-11-15",
+    "checked": "2026-12-02",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-07-28",
@@ -113,7 +121,7 @@
   },
   "escrs": {
     "series_id": "escrs",
-    "checked": "2026-11-15",
+    "checked": "2026-12-02",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": null,
@@ -128,7 +136,7 @@
   },
   "euretina": {
     "series_id": "euretina",
-    "checked": "2026-11-15",
+    "checked": "2026-12-02",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-09-16",
@@ -138,10 +146,16 @@
     "venue": "Bella Center",
     "website": null,
     "source": "https://euretina.org/future-meetings/",
-    "deadlines": [],
-    "discarded": [
-      "early_bird 2027-07-30: citazione assente dal testo"
-    ]
+    "deadlines": [
+      {
+        "type": "early_bird",
+        "date": "2027-07-30",
+        "quote": "Early Registration Fees available until\n30 July\n.",
+        "label": "Early Registration Fees available until",
+        "source": "https://euretina.org/copenhagen-27/session-submission-terms/"
+      }
+    ],
+    "discarded": []
   },
   "macula": {
     "series_id": "macula",
@@ -177,7 +191,7 @@
   },
   "sicsso": {
     "series_id": "sicsso",
-    "checked": "2026-11-15",
+    "checked": "2026-12-02",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-06-24",
@@ -186,7 +200,7 @@
     "country": "Italy",
     "venue": "Shangri-La",
     "website": "https://sicsso.org/2027/",
-    "source": "https://sicsso.org/2027/",
+    "source": "https://sicsso.org/new/",
     "deadlines": [],
     "discarded": [
       "abstract 2026-11-18: etichetta 'CALL FOR\\nORAL PRESENTATION & POSTER' assente o non coerente con il tipo di scadenza"
@@ -194,7 +208,7 @@
   },
   "wgc": {
     "series_id": "wgc",
-    "checked": "2026-11-15",
+    "checked": "2026-12-02",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-04-20",

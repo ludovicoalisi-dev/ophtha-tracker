@@ -20,14 +20,14 @@ Retina Image Bank
 The Retina Challenge
 Retina Atlas
 Education
-ASRS and ACCME Conflict of Interest Policies
-CME
-2025 Annual Meeting Papers and Cases On Demand
-Webinars
-RETAP: Retina Education and Training for Allied Health Professionals
-Guidance for Planners, Authors, and Faculty
-Calendar
 2027 Business of Retina Meeting
+Webinars
+CME
+ASRS and ACCME Conflict of Interest Policies
+RETAP: Retina Education and Training for Allied Health Professionals
+Calendar
+2025 Annual Meeting Papers and Cases On Demand
+Guidance for Planners, Authors, and Faculty
 Publications
 Retina Times
 Journal of VitreoRetinal Diseases
@@ -36,10 +36,8 @@ Retina FYI
 Annual Meeting Daily News Brief
 Retina Advocacy & Practice News
 Annual Meeting
-Mobile App Download Instructions
 FutureSight Innovation Meeting
 ASRS Awards and Nominations
-2026 Annual Meeting Program
 ASRS Awards
 About the Honor Awards Program
 Future Annual Meetings
@@ -96,9 +94,9 @@ Advanced Retinal Imaging
 Member Services
 Update Your Profile
 View Your Payment History
+Fellow of the American Society of Retina Specialists (FASRS)
 Focused Practice Designation
 Retina Career Center
-Fellow of the American Society of Retina Specialists (FASRS)
 Financial Disclosure FAQs
 Human Research Committee
 Annual Meeting
@@ -152,7 +150,7 @@ Chicago
 Illinois
 60640
 (312) 578-8760 phone
-info@asrs.org
+[email protected]
 © 2026 The American Society of Retina Specialists. All rights reserved.
 Privacy statement
 .
