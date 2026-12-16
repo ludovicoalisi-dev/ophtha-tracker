@@ -1,13 +1,13 @@
 {
   "aiccer": {
     "series_id": "aiccer",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-03-18",
     "end": "2027-03-20",
     "city": "Bari",
-    "country": "Italia",
+    "country": null,
     "venue": "Nuova Fiera del Levante",
     "website": null,
     "source": "https://www.aiccer.it/",
@@ -16,7 +16,7 @@
   },
   "apao": {
     "series_id": "apao",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-03-18",
@@ -30,21 +30,21 @@
       {
         "type": "abstract_open",
         "date": "2026-04-15",
-        "quote": "April 15, 2026",
+        "quote": "Abstract Submission Opens\nApril 15, 2026",
         "label": "Abstract Submission Opens",
         "source": "https://2027.apaophth.org/important-dates/"
       },
       {
         "type": "abstract",
         "date": "2026-09-23",
-        "quote": "September 23, 2026",
+        "quote": "Abstract Submission Closes\nSeptember 23, 2026\n(extended from the original September 7)",
         "label": "Abstract Submission Closes",
         "source": "https://2027.apaophth.org/important-dates/"
       },
       {
         "type": "early_bird",
         "date": "2026-10-12",
-        "quote": "October 12, 2026",
+        "quote": "Early Bird Registration Closes\nOctober 12, 2026",
         "label": "Early Bird Registration Closes",
         "source": "https://2027.apaophth.org/important-dates/"
       }
@@ -53,7 +53,7 @@
   },
   "ascrs": {
     "series_id": "ascrs",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-04-02",
@@ -76,33 +76,42 @@
   },
   "asrs": {
     "series_id": "asrs",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-07-28",
     "end": "2027-07-31",
-    "city": "San Francisco",
+    "city": null,
     "country": null,
     "venue": null,
     "website": null,
-    "source": "https://www.asrs.org/annual-meeting",
+    "source": "https://www.asrs.org/annual-meeting/registration",
     "deadlines": [
       {
         "type": "abstract_open",
         "date": "2026-12-03",
-        "quote": "Abstract submissions will open on December 3, 2026 and close on January 28, 2027.",
-        "label": "Abstract submissions will open on December 3, 2026 and close on January 28, 2027.",
-        "source": "https://www.asrs.org/annual-meeting"
+        "quote": "Abstract Submissions: December 3, 2026 - January 28, 2027",
+        "label": "Abstract Submissions",
+        "source": "https://www.asrs.org/annual-meeting/registration"
       },
       {
         "type": "abstract",
         "date": "2027-01-28",
-        "quote": "Abstract submissions will open on December 3, 2026 and close on January 28, 2027.",
-        "label": "Abstract submissions will open on December 3, 2026 and close on January 28, 2027.",
-        "source": "https://www.asrs.org/annual-meeting"
+        "quote": "General abstract submissions are open until 11:59 PM Central Time on January 28, 2027.",
+        "label": "General abstract submissions",
+        "source": "https://www.asrs.org/annual-meeting/abstracts"
+      },
+      {
+        "type": "late_breaking",
+        "date": "2027-06-16",
+        "quote": "Late-breaking submissions will be accepted May 5 through June 16.",
+        "label": "Late-breaking submissions",
+        "source": "https://www.asrs.org/annual-meeting/abstracts"
       }
     ],
-    "discarded": []
+    "discarded": [
+      "sede senza riscontro nel testo: 'Moscone Convention Center'"
+    ]
   },
   "egs": {
     "series_id": "egs",
@@ -121,7 +130,7 @@
   },
   "escrs": {
     "series_id": "escrs",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": null,
@@ -136,7 +145,7 @@
   },
   "euretina": {
     "series_id": "euretina",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-09-16",
@@ -150,8 +159,8 @@
       {
         "type": "early_bird",
         "date": "2027-07-30",
-        "quote": "Early Registration Fees available until\n30 July\n.",
-        "label": "Early Registration Fees available until",
+        "quote": "Early Registration Fees available until 30 July .",
+        "label": "Early Registration Fees available until 30 July .",
         "source": "https://euretina.org/copenhagen-27/session-submission-terms/"
       }
     ],
@@ -159,7 +168,7 @@
   },
   "macula": {
     "series_id": "macula",
-    "checked": "2026-11-15",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-06-09",
@@ -191,7 +200,7 @@
   },
   "sicsso": {
     "series_id": "sicsso",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-06-24",
@@ -200,15 +209,15 @@
     "country": "Italy",
     "venue": "Shangri-La",
     "website": "https://sicsso.org/2027/",
-    "source": "https://sicsso.org/new/",
+    "source": "https://sicsso.org/2027/",
     "deadlines": [],
     "discarded": [
-      "abstract 2026-11-18: etichetta 'CALL FOR\\nORAL PRESENTATION & POSTER' assente o non coerente con il tipo di scadenza"
+      "abstract 2026-11-18: etichetta 'CALL FOR ORAL PRESENTATION & POSTER' assente o non coerente con il tipo di scadenza"
     ]
   },
   "wgc": {
     "series_id": "wgc",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "model": "gemini-flash-latest",
     "year": 2027,
     "start": "2027-04-20",
